@@ -177,25 +177,25 @@ The team could test the basic table flow before adding floor planning.
 
 How the work changed
 
-## From broad exploration to a smaller first scope.
+## How I worked through an unclear scope.
 
-Bar Tabs shipped first. The team then narrowed Table Service one decision at a time.
+Bar Tabs shipped first. Table Service began with too many connected questions, so I brought one decision at a time to the team.
 
 ### 01 · Research and release: Build the Bar Tabs base
 
 I researched service work and led the first flows. A teammate led the shared kit. Product, engineering, and quality teams reviewed the February 2026 release.
 
-### 02 · Explore: Map Table Service
+### 02 · Explore: Map the unknowns
 
-The first design case covered floor planning, seats, table status, and recovery.
+The first design case covered floor planning, seats, table status, and recovery. I used a connected AI-assisted prototype to compare flows and check edge cases against POS code. It was a design test, not a production feature.
 
 ### 03 · Reduce: Start with a list
 
-I asked for a smaller first release. The team chose a table list and moved floor planning later.
+I asked for a smaller first release. The team chose a table list and moved floor planning later. Short FigJam reviews helped us settle one decision each day.
 
-### 04 · Refine: Work through seat actions
+### 04 · Refine: Show the seat decisions
 
-I led ordering while another designer led the visualizer. The design blocks removal of a seat with items. Two options await estimates and user review.
+I led ordering while another designer led the visualizer. The screens above show a seat with an item and the guard that prevents its removal. Two seat-action options await estimates and user review.
 
 Result
 
